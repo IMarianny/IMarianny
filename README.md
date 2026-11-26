@@ -1,31 +1,45 @@
-# MARIANNY.exe 👩🏻‍💻
+# MARIANNY.exe 💜
 
-`Transformando curiosidade em código.`
+<p align="center">
+  <i>Desenvolvendo ideias, construindo possibilidades.</i>
+</p>
 
-Sou Marianny, estudante de Análise e Desenvolvimento de Sistemas (ADS), apaixonada por tecnologia, criatividade e desenvolvimento web.
+---
+
+### ✦ SOBRE MIM
+
+Olá! Sou Marianny, estudante de **Análise e Desenvolvimento de Sistemas (ADS)**, apaixonada por tecnologia, criatividade e desenvolvimento web.
 
 Acredito que toda grande ideia merece ganhar vida através da tecnologia.
 
-### / ATUALMENTE 
-<h3> / TECNOLOGIAS </h3>
-
-<div>
-  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
-</div>
-- 🎓 Cursando Análise e Desenvolvimento de Sistemas
+- 🎓 Estudante de ADS — 3º semestre
 - 💻 Explorando o desenvolvimento Front-end
-- 🌱 Aprendendo HTML, CSS e JavaScript
+- 🌱 Em constante aprendizado
+- 📍 Brasil 🇧🇷
 
-### / MINHA MENTALIDADE
-Criar. Experimentar. Evoluir. Repetir.
+### ⌘ TECNOLOGIAS
 
-### / MEUS PROJETOS
-Transformando conhecimentos em projetos reais e ideias em experiências digitais.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=light" />
+</p>
 
-### / CONECTE-SE
-📍 Brasil 🇧🇷
+### ✧ ATUALMENTE
 
-`// o futuro está sendo desenvolvido.`
+- Aprimorando meus conhecimentos em HTML e CSS.
+- Aprendendo JavaScript.
+- Desenvolvendo meus primeiros projetos web.
+- Construindo meu portfólio profissional.
+
+### ♡ PROJETOS
+
+Em breve, projetos desenvolvidos durante minha jornada na tecnologia.
+
+
+---
+
+<p align="center">
+  <i>O futuro está sendo desenvolvido. ♡</i>
+</p>
 <!--
 **IMarianny/IMarianny** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
