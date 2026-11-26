@@ -6,7 +6,12 @@ Sou Marianny, estudante de Análise e Desenvolvimento de Sistemas (ADS), apaixon
 
 Acredito que toda grande ideia merece ganhar vida através da tecnologia.
 
-### / ATUALMENTE
+### / ATUALMENTE 
+<h3> / TECNOLOGIAS </h3>
+
+<div>
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
+</div>
 - 🎓 Cursando Análise e Desenvolvimento de Sistemas
 - 💻 Explorando o desenvolvimento Front-end
 - 🌱 Aprendendo HTML, CSS e JavaScript
