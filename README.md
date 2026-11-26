@@ -1,24 +1,26 @@
 # MARIANNY.exe 👩🏻‍💻
 
-`Turning curiosity into code.`
+`Transformando curiosidade em código.`
 
-I'm Marianny — an ADS student, exploring the intersection of technology, creativity and web development.
+Sou Marianny, estudante de Análise e Desenvolvimento de Sistemas (ADS), apaixonada por tecnologia, criatividade e desenvolvimento web.
 
-I believe every great idea deserves to become something real.
+Acredito que toda grande ideia merece ganhar vida através da tecnologia.
 
-### / CURRENTLY
-- 🎓 Systems Analysis and Development
-- 💻 Exploring Front-end Development
-- 🌱 Learning HTML, CSS & JavaScript
+### / ATUALMENTE
+- 🎓 Cursando Análise e Desenvolvimento de Sistemas
+- 💻 Explorando o desenvolvimento Front-end
+- 🌱 Aprendendo HTML, CSS e JavaScript
 
-### / MY MINDSET
-Create. Experiment. Improve. Repeat.
+### / MINHA MENTALIDADE
+Criar. Experimentar. Evoluir. Repetir.
 
-### / THE JOURNEY
-Building projects, developing skills and turning ideas into digital experiences.
+### / MEUS PROJETOS
+Transformando conhecimentos em projetos reais e ideias em experiências digitais.
 
-📍 Brazil 🇧🇷
+### / CONECTE-SE
+📍 Brasil 🇧🇷
 
+`// o futuro está sendo desenvolvido.`
 <!--
 **IMarianny/IMarianny** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
